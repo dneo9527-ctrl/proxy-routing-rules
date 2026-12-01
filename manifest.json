@@ -13,13 +13,13 @@
     },
     "residential": {
       "path": "rules/residential.list",
-      "count": 6,
-      "sha256": "15a88d269a2c5461fea93fd8118fabc92c457cd931543ffff04d5e34fc29af8d"
+      "count": 1,
+      "sha256": "b5dcc84c511a98f42d40eb5e41168a00eed3305db76b54e90558aa8302997a2a"
     },
     "proxy": {
       "path": "rules/proxy.list",
-      "count": 1,
-      "sha256": "4640a49a0f2b50a1dc3fbd4e4a4f1c0ccbc2c6ca0b451b0db63b01ae607f7e1d"
+      "count": 6,
+      "sha256": "fe134518883a9fdaa4d4d03d8d3960e8c87dca910bb76e70e2c14a4c42c23ef9"
     }
   }
 }

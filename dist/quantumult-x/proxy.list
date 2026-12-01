@@ -1,2 +1,7 @@
 # Generated; edit rules/proxy.list instead.
-host,proxy-rules-placeholder.invalid,PROXY
+host-suffix,anthropic.com,PROXY
+host-suffix,claude.ai,PROXY
+host-suffix,claude.com,PROXY
+host-suffix,claude.app,PROXY
+host-suffix,claudeusercontent.com,PROXY
+host-suffix,claudemcpcontent.com,PROXY

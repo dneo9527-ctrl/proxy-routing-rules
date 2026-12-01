@@ -30,7 +30,8 @@ class RuleTests(unittest.TestCase):
     def test_qx_mapping(self):
         built = artifacts(read_sources())
         self.assertIn("host,key.qudad.icu,direct\n", built["dist/quantumult-x/direct.list"])
-        self.assertIn("host-suffix,claude.ai,RESIDENTIAL\n", built["dist/quantumult-x/residential.list"])
+        self.assertIn("host-suffix,claude.ai,PROXY\n", built["dist/quantumult-x/proxy.list"])
+        self.assertIn("host,residential-rules-placeholder.invalid,RESIDENTIAL\n", built["dist/quantumult-x/residential.list"])
 
 
 if __name__ == "__main__":
