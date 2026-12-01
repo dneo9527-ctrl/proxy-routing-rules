@@ -1,6 +1,6 @@
 # 我的多端分流规则
 
-GitHub 主仓库保存个人规则，现有 VPS 提供发布副本。日常把「网站 + 直连 / 代理 / 住宅 / 拒绝」发给 Codex，由 Codex 修改、检查、提交，再发布和验证。
+GitHub 主仓库保存个人规则，现有 VPS 提供发布副本。日常把「网站 + 直连 / 代理 / 拒绝」发给 Codex，由 Codex 修改、检查、提交，再发布和验证。
 
 这是公开域名规则仓库，不包含节点、账户、订阅地址或认证资料。它不是可直接替换全部客户端配置的节点订阅。
 
@@ -9,13 +9,13 @@ GitHub 主仓库保存个人规则，现有 VPS 提供发布副本。日常把�
 | 源文件 | 用途 | 当前策略映射 |
 | --- | --- | --- |
 | [direct.list](rules/direct.list) | 强制直连，包括 `key.qudad.icu` | DIRECT |
-| [proxy.list](rules/proxy.list) | 强制默认代理 | PROXY |
-| [residential.list](rules/residential.list) | Claude 等住宅出口 | Claude / 住宅组 |
+| [proxy.list](rules/proxy.list) | Claude 等站点使用默认 VPS 代理 | PROXY |
+| [residential.list](rules/residential.list) | 旧客户端兼容地址，仅保留 `.invalid` 占位 | 旧配置对应策略 |
 | [reject.list](rules/reject.list) | 拒绝连接 | REJECT |
 
 每行仅使用 `DOMAIN,example.com` 或 `DOMAIN-SUFFIX,example.com`，不附加策略名称。前者只匹配精确域名，后者包含该域名及其子域名。空规则组保留 `.invalid` 占位。
 
-客户端中保留管理入口、DNS、局域网规则的优先级，再按 **拒绝 → 直连 → 住宅 → 代理** 引用这四份规则，之后才是大范围基础规则。住宅组必须有住宅节点且以 REJECT 兜底，不能自动回落到 DIRECT。全局代理模式会绕过规则，请在规则模式下使用。
+客户端中保留管理入口、DNS、局域网规则的优先级，再按 **拒绝 → 直连 → 代理** 引用规则，之后才是大范围基础规则。旧配置还可读取兼容地址。全局代理模式会绕过规则，请在规则模式下使用。
 
 ## 引用地址
 
